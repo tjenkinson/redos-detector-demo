@@ -39,7 +39,7 @@
     "micromatch": "4.0.8",
     "parcel": "2.16.4",
     "playwright": "1.65.1",
-    "posthtml-expressions": "1.11.4",
+    "posthtml-expressions": "2.0.0",
     "prettier": "3.0.3",
     "redos-detector": "6.1.4",
     "tslib": "2.9.1",
